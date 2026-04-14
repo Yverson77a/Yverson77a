@@ -1,16 +1,116 @@
-## Hi there 👋
+<!-- TYPING EFFECT -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=28&center=true&vCenter=true&width=1000&lines=Olá,+eu+sou+o+Allan+👨‍💻;Desenvolvedor+Full+Stack;Buscando+minha+primeira+oportunidade+🚀;Sempre+aprendendo+novas+tecnologias" />
+</p>
 
-<!--
-**Yverson77a/Yverson77a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+<h1 align="center">👨‍💻 Allan Yverson</h1>
+<h3 align="center">Desenvolvedor Full Stack | Em busca de Estágio</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Sobre mim
+
+🎯 Tenho 18 anos e sou de São Paulo  
+🎓 Técnico em Desenvolvimento de Sistemas pela **Etec Jacinto Ferreira de Sá**  
+📚 Cursando **Análise e Desenvolvimento de Sistemas** na **FATEC Ourinhos**  
+
+💡 Apaixonado por tecnologia, focado em evoluir como desenvolvedor e conquistar minha primeira oportunidade na área.
+
+---
+
+## 🧠 Foco atual
+
+- 💻 Desenvolvimento Web (Front-end + Back-end)  
+- 🚀 Projetos práticos e reais  
+- 📚 Evolução contínua  
+- 🤝 Networking e oportunidades  
+
+---
+
+## 🛠️ Tecnologias
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,dart,mysql" />
+</p>
+
+---
+
+## ⚙️ Ferramentas
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=github,vscode,clion,figma,notion" />
+</p>
+
+---
+
+## 📊 Estatísticas
+
+<table align="center">
+  <tr>
+    <td>
+      <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Yverson77a&show_icons=true&theme=tokyonight"/>
+    </td>
+    <td>
+      <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Yverson77a&layout=compact&theme=tokyonight"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Projetos em destaque
+
+🔹 Em breve adicionarei meus principais projetos aqui  
+🔹 Explore meus repositórios abaixo 👇  
+
+👉 https://github.com/sergio-frazon
+
+---
+
+## 📫 Contato
+
+💬 Vamos conversar? Estou aberto a oportunidades, projetos e networking!
+
+<p align="center">
+
+  <a href="mailto:allanyversondossantos@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  
+<a href="https://www.linkedin.com/in/allan-yverson-b87a69341/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+  <a href="https://wa.me/5514988331365" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+  </a>
+
+</p>
+
+---
+
+## 🎯 Objetivo
+
+Busco uma oportunidade de **estágio em desenvolvimento** onde eu possa:
+
+✔ Aplicar meus conhecimentos na prática  
+✔ Aprender com profissionais experientes  
+✔ Evoluir como desenvolvedor  
+✔ Contribuir com soluções reais  
+
+---
+
+## ⚡ Diferenciais
+
+- 🧩 Lógica de programação bem desenvolvida  
+- 🌐 Experiência com desenvolvimento web  
+- 🎨 Noções de UI/UX  
+- 📈 Facilidade de aprendizado e adaptação  
+
+---
+
+<p align="center">
+  🚀 <strong>Obrigado por visitar meu perfil!</strong>
+</p>
